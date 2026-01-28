@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📌 Quản lý Posts</h1>
+
+  <div class="card">
+    <h2>➕ Thêm Post</h2>
+    <input id="title" placeholder="Tiêu đề post">
+    <input id="views" type="number" placeholder="Views">
+    <button onclick="createPost()">Thêm</button>
+  </div>
+
+  <div class="card">
+    <h2>📄 Danh sách Posts</h2>
+    <ul id="postList"></ul>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

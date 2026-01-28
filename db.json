@@ -1,0 +1,71 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100,
+      "isDeleted": true
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200,
+      "isDeleted": true
+    },
+    {
+      "id": "3",
+      "title": "Post mới 3",
+      "views": 0,
+      "isDeleted": true
+    },
+    {
+      "id": "4",
+      "title": "Post mới 4",
+      "views": 0,
+      "isDeleted": true
+    },
+    {
+      "id": "5",
+      "title": "Post mới 5",
+      "views": 0,
+      "isDeleted": false
+    },
+    {
+      "id": "6",
+      "title": "Post mới 6",
+      "views": 0,
+      "isDeleted": false
+    },
+    {
+      "id": "7",
+      "title": "Post mới 7",
+      "views": 0,
+      "isDeleted": true
+    },
+    {
+      "id": "8",
+      "title": "",
+      "views": 0,
+      "isDeleted": true
+    },
+    {
+      "id": "9",
+      "title": "ok",
+      "views": "2",
+      "isDeleted": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ]
+}
